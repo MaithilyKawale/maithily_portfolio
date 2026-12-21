@@ -23,6 +23,3 @@ Open `index.html` in a browser, or serve the folder with any static file server.
 
 ## Deployment
 The site is static and can be hosted with GitHub Pages. In the repository settings, select the publishing branch and root folder under **Pages**.
-
-## Notes
-Project buttons currently point to the public GitHub repositories page. Replace them with direct project repository URLs and add live demos when those links are ready. A resume download link can be added once a public PDF is included in the repository.
