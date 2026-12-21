@@ -75,3 +75,22 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offse
  .hero-home .visual-stage{height:320px}
  .hero-home .portrait{width:min(245px,76%);height:305px}
 }
+
+
+/* Keep the portrait artwork in its existing position; place its caption underneath */
+.hero-home .visual-stage{overflow:visible}
+.hero-home .visual-caption{
+  left:50%;
+  bottom:-28px;
+  z-index:6;
+  transform:translateX(-50%);
+  white-space:nowrap;
+  text-align:center;
+  line-height:1.4;
+  pointer-events:none;
+}
+.hero-home{padding-bottom:68px}
+@media(max-width:760px){
+  .hero-home{padding-bottom:58px}
+  .hero-home .visual-caption{bottom:-25px}
+}
