@@ -134,3 +134,69 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offse
 @media(max-width:760px){
   .hero-home .visual-caption{margin:-12px 0 0}
 }
+
+
+/* Profile card composition inspired by the supplied reference */
+.hero-home .visual-stage{
+  height:510px;
+  min-height:0;
+  display:grid;
+  place-items:center;
+  isolation:isolate;
+}
+.hero-home .visual-stage::before{
+  content:"";
+  position:absolute;
+  z-index:2;
+  width:min(390px,82%);
+  height:465px;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-47%) translate(18px,22px);
+  border-radius:46% 46% 34px 34px;
+  background:linear-gradient(145deg,rgba(139,124,255,.18),rgba(93,224,208,.04));
+  border:1px solid rgba(139,124,255,.16);
+  box-shadow:0 24px 55px rgba(0,0,0,.28);
+  pointer-events:none;
+}
+.hero-home .portrait{
+  position:relative;
+  z-index:3;
+  left:auto;
+  right:auto;
+  width:min(390px,82%);
+  max-width:calc(100% - 70px);
+  height:465px;
+  object-fit:cover;
+  object-position:center 22%;
+  border-radius:46% 46% 32px 32px;
+  border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 0 0 8px rgba(139,124,255,.08),0 24px 65px rgba(0,0,0,.38);
+  animation:portraitFloat 6s ease-in-out infinite;
+}
+.hero-home .label-ai{top:14%;left:2%;z-index:6}
+.hero-home .label-data{right:-1%;bottom:27%;z-index:6}
+.hero-home .floating-cube{z-index:4}
+.hero-home .glass-diamond{z-index:2}
+.hero-home .glass-ring{z-index:2}
+.hero-home .visual-caption{margin:-12px 0 0;position:relative;z-index:7}
+@media(max-width:900px){
+  .hero-home .visual-stage{height:455px}
+  .hero-home .visual-stage::before{height:410px;width:min(350px,82%)}
+  .hero-home .portrait{width:min(350px,82%);height:410px}
+  .hero-home .label-ai{left:0;top:13%}
+  .hero-home .label-data{right:0;bottom:25%}
+}
+@media(max-width:760px){
+  .hero-home .visual-stage{height:405px}
+  .hero-home .visual-stage::before{height:350px;width:min(285px,76%);transform:translate(-50%,-47%) translate(14px,18px)}
+  .hero-home .portrait{width:min(285px,76%);height:350px;max-width:calc(100% - 60px)}
+  .hero-home .label-ai{left:5%;top:9%}
+  .hero-home .label-data{right:3%;bottom:23%}
+}
+@media(max-width:420px){
+  .hero-home .visual-stage{height:355px}
+  .hero-home .visual-stage::before{height:305px;width:min(245px,76%)}
+  .hero-home .portrait{width:min(245px,76%);height:305px}
+  .hero-home .float-label{font-size:.58rem;padding:6px 8px}
+}
