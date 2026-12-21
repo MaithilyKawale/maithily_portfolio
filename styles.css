@@ -94,3 +94,21 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offse
   .hero-home{padding-bottom:58px}
   .hero-home .visual-caption{bottom:-25px}
 }
+
+
+/* Match the reference: caption sits centered at the portrait's lower edge */
+.hero-home .visual-caption{
+  left:calc(50% - 52px);
+  bottom:-2px;
+  transform:translateX(-50%);
+  z-index:8;
+  width:max-content;
+  text-align:center;
+  white-space:nowrap;
+  line-height:1.4;
+}
+.hero-home{padding-bottom:38px}
+@media(max-width:760px){
+  .hero-home .visual-caption{left:50%;bottom:-2px}
+  .hero-home{padding-bottom:34px}
+}
